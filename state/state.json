@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "lastRunAt": "2026-12-17T18:18:06Z",
+  "lastRunAt": "2026-12-17T18:28:13Z",
   "sources": {
     "exchangerate-api": {
-      "lastOkAt": "2026-12-17T18:18:06Z"
+      "lastOkAt": "2026-12-17T18:28:13Z"
     },
     "fawazahmed0": {
       "bodySha256": "de431f9d431629bd5a72ed139cb5705d9620e76da0ffbf71d82d962ff06d3947",
-      "lastOkAt": "2026-12-17T18:18:06Z"
+      "lastOkAt": "2026-12-17T18:28:13Z"
     },
     "frankfurter": {
       "bodySha256": "493f90c9bdcdc702203735e0cc9dc77b8a16fa668a8e52c0690d65173c3d1a86",
-      "lastOkAt": "2026-12-17T18:18:06Z"
+      "lastOkAt": "2026-12-17T18:28:13Z"
     }
   },
   "merge": {}
